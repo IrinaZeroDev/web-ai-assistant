@@ -1,0 +1,31 @@
+# Окружение
+.env
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Векторная база и пользовательские данные
+data/chroma/
+backend/data/chroma/
+data/corpus/*
+!data/corpus/.gitkeep
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE / OS
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store
